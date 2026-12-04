@@ -20,7 +20,6 @@ const reviews = [
     name: "Tariq Mahmood (F-11, Islamabad)",
     review:
       "Sania Home Maid Services provided us with a very reliable and honest house maid. Highly satisfied with their verified staff.",
-    image: "https://randomuser.me/api/portraits/men/11.jpg",
   },
 
   {
@@ -28,7 +27,6 @@ const reviews = [
     name: "Ayesha Siddiqui (DHA Phase 2)",
     review:
       "Very happy with their babysitter and cook services. The staff is polite, hygienic, and well-trained.",
-    image: "https://randomuser.me/api/portraits/women/24.jpg",
   },
 
   {
@@ -36,7 +34,6 @@ const reviews = [
     name: "Dr. Kamran Ahmed (Bahria Town)",
     review:
       "We hired a home nurse and patient care attendant through Sania Home Maid Services. Truly caring and professional team.",
-    image: "https://randomuser.me/api/portraits/men/32.jpg",
   },
 
   {
@@ -44,7 +41,6 @@ const reviews = [
     name: "Samee Ullah",
     review:
       "Professional agency with fast response and excellent customer support in Islamabad and Rawalpindi.",
-    image: "/images/finalimg/samee.jpg",
   },
 ];
 
@@ -122,14 +118,6 @@ const ReviewSlider = () => {
                 }}
               >
                 {/* Avatar */}
-                <div className="avatarContainer">
-                  <img
-                    src={review.image}
-                    alt={review.name}
-                    className="avatar"
-                    loading="lazy"
-                  />
-                </div>
 
                 {/* Name */}
                 <Typography variant="h6" className="reviewName">
@@ -196,8 +184,6 @@ const Wrapper = styled.section`
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
 
     transition: 0.3s ease;
-
-    min-height: 370px;
   }
 
   .avatarContainer {
